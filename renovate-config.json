@@ -1,7 +1,7 @@
 {
   "$schema": "https://docs.renovatebot.com/renovate-schema.json",
   "description": "Default dependency update policy for gr1m0h OSS repositories.",
-  "extends": ["config:recommended"],
+  "extends": ["config:best-practices"],
   "packageRules": [
     {
       "description": "Use repository merge requirements for routine updates.",
