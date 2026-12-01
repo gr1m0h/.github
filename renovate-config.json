@@ -1,0 +1,19 @@
+{
+  "$schema": "https://docs.renovatebot.com/renovate-schema.json",
+  "description": "Default dependency update policy for gr1m0h OSS repositories.",
+  "extends": ["config:best-practices"],
+  "packageRules": [
+    {
+      "description": "Use repository merge requirements for routine updates.",
+      "matchUpdateTypes": ["minor", "patch", "pin", "digest"],
+      "automerge": true
+    },
+    {
+      "description": "Roll out the shared workflows through the OSS management repository.",
+      "matchManagers": ["github-actions"],
+      "matchPackageNames": ["gr1m0h/.github"],
+      "enabled": false
+    }
+  ],
+  "platformAutomerge": true
+}
