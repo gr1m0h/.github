@@ -9,10 +9,22 @@
       "automerge": true
     },
     {
-      "description": "Roll out the shared workflows through the OSS management repository.",
+      "description": "Group pinned updates to the shared OSS workflows.",
       "matchManagers": ["github-actions"],
+      "matchDepTypes": ["workflow"],
       "matchPackageNames": ["gr1m0h/.github"],
-      "enabled": false
+      "groupName": "shared OSS workflows",
+      "pinDigests": true,
+      "automerge": false
+    },
+    {
+      "description": "Merge compatible shared workflow releases after checks pass.",
+      "matchManagers": ["github-actions"],
+      "matchDepTypes": ["workflow"],
+      "matchPackageNames": ["gr1m0h/.github"],
+      "matchUpdateTypes": ["minor", "patch"],
+      "automerge": true,
+      "platformAutomerge": false
     }
   ],
   "platformAutomerge": true
