@@ -1,5 +1,9 @@
 # Changelog
 
+## [v1.1.13](https://github.com/gr1m0h/.github/compare/v1.1.12...v1.1.13) - 2026-12-02
+
+- fix: keep automerge checks in Renovate by @gr1m0h in https://github.com/gr1m0h/.github/pull/54
+
 ## [v1.1.12](https://github.com/gr1m0h/.github/compare/v1.1.11...v1.1.12) - 2026-12-02
 
 - feat(renovate): add shared OSS preset by @gr1m0h in https://github.com/gr1m0h/.github/pull/50
