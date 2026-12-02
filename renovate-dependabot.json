@@ -1,0 +1,6 @@
+{
+  "description": "Use Renovate for regular updates and Dependabot for vulnerability fixes.",
+  "extends": ["github>gr1m0h/.github:renovate-config"],
+  "vulnerabilityAlerts": { "enabled": false },
+  "osvVulnerabilityAlerts": false
+}

@@ -1,6 +1,6 @@
 {
   "$schema": "https://docs.renovatebot.com/renovate-schema.json",
-  "description": "Default dependency update policy for gr1m0h OSS repositories.",
+  "description": "Default dependency update policy for gr1m0h OSS repositories. Repositories with Dependabot security updates enabled can use the renovate-dependabot preset.",
   "extends": ["config:best-practices"],
   "packageRules": [
     {
