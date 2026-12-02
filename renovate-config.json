@@ -23,9 +23,10 @@
       "matchDepTypes": ["workflow"],
       "matchPackageNames": ["gr1m0h/.github"],
       "matchUpdateTypes": ["minor", "patch"],
-      "automerge": true,
-      "platformAutomerge": false
+      "automerge": true
     }
   ],
-  "platformAutomerge": true
+  "platformAutomerge": false,
+  "platformCommit": "enabled",
+  "gitIgnoredAuthors": []
 }
