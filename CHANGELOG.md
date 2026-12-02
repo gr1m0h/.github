@@ -1,5 +1,13 @@
 # Changelog
 
+## [v1.1.12](https://github.com/gr1m0h/.github/compare/v1.1.11...v1.1.12) - 2026-12-02
+
+- feat(renovate): add shared OSS preset by @gr1m0h in https://github.com/gr1m0h/.github/pull/50
+- feat: let Renovate update shared workflows by @gr1m0h in https://github.com/gr1m0h/.github/pull/52
+- feat: add a Renovate preset for Dependabot security updates by @gr1m0h in https://github.com/gr1m0h/.github/pull/53
+- chore(deps): bump jdx/mise-action from 4.2.5 to 5.2.2 by @dependabot[bot] in https://github.com/gr1m0h/.github/pull/46
+- chore(deps): bump the actions-minor-patch group across 1 directory with 9 updates by @dependabot[bot] in https://github.com/gr1m0h/.github/pull/49
+
 ## [v1.1.11](https://github.com/gr1m0h/.github/compare/v1.1.10...v1.1.11) - 2026-10-22
 
 - fix(security): update scanners and audit build dependencies by @gr1m0h in https://github.com/gr1m0h/.github/pull/42
