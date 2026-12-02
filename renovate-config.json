@@ -1,0 +1,31 @@
+{
+  "$schema": "https://docs.renovatebot.com/renovate-schema.json",
+  "description": "Default dependency update policy for gr1m0h OSS repositories. Repositories with Dependabot security updates enabled can use the renovate-dependabot preset.",
+  "extends": ["config:best-practices"],
+  "packageRules": [
+    {
+      "description": "Use repository merge requirements for routine updates.",
+      "matchUpdateTypes": ["minor", "patch", "pin", "digest"],
+      "automerge": true
+    },
+    {
+      "description": "Group pinned updates to the shared OSS workflows.",
+      "matchManagers": ["github-actions"],
+      "matchDepTypes": ["workflow"],
+      "matchPackageNames": ["gr1m0h/.github"],
+      "groupName": "shared OSS workflows",
+      "pinDigests": true,
+      "automerge": false
+    },
+    {
+      "description": "Merge compatible shared workflow releases after checks pass.",
+      "matchManagers": ["github-actions"],
+      "matchDepTypes": ["workflow"],
+      "matchPackageNames": ["gr1m0h/.github"],
+      "matchUpdateTypes": ["minor", "patch"],
+      "automerge": true,
+      "platformAutomerge": false
+    }
+  ],
+  "platformAutomerge": true
+}
