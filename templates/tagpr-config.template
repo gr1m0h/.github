@@ -1,5 +1,0 @@
-[tagpr]
-	releaseBranch = <branch>
-	vPrefix = true
-	release = <release>
-	versionFile = -
