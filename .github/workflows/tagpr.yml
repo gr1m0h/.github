@@ -1,14 +1,20 @@
 name: tagpr
-# Maintains a release PR on every push to main. Merging the PR cuts the next
-# semver tag automatically. Bump kind is controlled by labels on merged PRs:
-#   tagpr:minor / tagpr:major (default: patch).
-#
-# No floating major tag (v1) is maintained: consumers must pin to a concrete
-# tag (vX.Y.Z) or a commit SHA. No GitHub Release is created.
 
 on:
-  push:
-    branches: [main]
+  workflow_call:
+    inputs:
+      config-path:
+        description: Optional tagpr configuration path relative to the caller repository root.
+        type: string
+        default: ""
+      collect-ci-metrics:
+        description: Run cicd-sensor before tagpr.
+        type: boolean
+        default: false
+    outputs:
+      tag:
+        description: Tag created or recovered by tagpr.
+        value: ${{ jobs.tagpr.outputs.tag }}
 
 permissions:
   contents: read
@@ -19,8 +25,18 @@ jobs:
     permissions:
       contents: write
       pull-requests: write
+    outputs:
+      tag: ${{ steps.tagpr.outputs.tag }}
     steps:
+      - if: inputs.collect-ci-metrics
+        uses: cicd-sensor/cicd-sensor-action@2bc31a18949a77cd5f5bd452f24f00fbb507cdf6 # v0.0.41
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          fetch-depth: 0
+          persist-credentials: false
       - uses: Songmu/tagpr@047aec4b6c0ce166f52958b5a97f5a3d927fd65b # v1.22.0
+        id: tagpr
+        with:
+          config: ${{ inputs.config-path }}
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}

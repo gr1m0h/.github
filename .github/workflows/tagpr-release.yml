@@ -1,0 +1,12 @@
+name: tagpr
+
+on:
+  push:
+    branches: [main]
+
+jobs:
+  tagpr:
+    uses: ./.github/workflows/tagpr.yml
+    permissions:
+      contents: write
+      pull-requests: write

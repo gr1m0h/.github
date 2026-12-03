@@ -15,9 +15,9 @@ name: release-go
 # workflow (GitHub's recursion guard), so a "push tag -> release" split would
 # need a PAT/App token. Co-locating goreleaser here avoids that.
 #
-# Consumers own their `.goreleaser.yaml`. Because tagpr creates the release,
-# set `release: { mode: append }` there so goreleaser uploads artifacts into
-# the existing release instead of failing on a duplicate.
+# Consumers own `.tagpr` and `.goreleaser.yaml`. Set `tagpr.release = false`
+# when GoReleaser owns the release. For an existing draft created by tagpr,
+# configure GoReleaser to append the artifacts to that draft.
 
 on:
   workflow_call:
@@ -42,21 +42,10 @@ permissions:
 
 jobs:
   tagpr:
-    runs-on: ubuntu-latest
+    uses: ./.github/workflows/tagpr.yml
     permissions:
       contents: write
       pull-requests: write
-    outputs:
-      tag: ${{ steps.tagpr.outputs.tag }}
-    steps:
-      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
-        with:
-          fetch-depth: 0
-          persist-credentials: false
-      - uses: Songmu/tagpr@047aec4b6c0ce166f52958b5a97f5a3d927fd65b # v1.22.0
-        id: tagpr
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
   goreleaser:
     needs: tagpr
