@@ -27,7 +27,8 @@ The caller templates in this repository are versioned inputs to public-repo-mana
 | `osv-scanner.yml` | OSV scan (SARIF upload) |
 | `actions-pin-lint.yml` | detect unpinned `uses:` refs |
 
-Every third-party action is SHA-pinned and runs the `cicd-sensor` step first.
+Shared Linux jobs start `cicd-sensor` before checkout, including tagpr and Go
+releases. Reusable workflow callers inherit that coverage from the jobs they call.
 
 ## Release
 
