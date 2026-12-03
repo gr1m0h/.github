@@ -15,6 +15,16 @@ jobs:
         with:
           fetch-depth: 2
       - uses: $/.github/actions/check-cicd-sensor
+      - name: Check for lockfile removal
+        if: hashFiles('.github/workflows/actions.lock') == ''
+        run: |
+          if git cat-file -e HEAD^1:.github/workflows/actions.lock 2>/dev/null; then
+            echo '::error file=.github/workflows/actions.lock::Restore the workflow dependency lockfile.'
+            exit 1
+          fi
+      - name: Verify the workflow dependency lockfile
+        if: hashFiles('.github/workflows/actions.lock') != ''
+        uses: github/gh-actions-lock@5fa07d19c267d19e29f4341f10fdf7f516375038 # verify/v0.5.1
       - name: install actionlint
         run: |
           bash <(curl -fsSL https://raw.githubusercontent.com/rhysd/actionlint/914e7df21a07ef503a81201c76d2b11c789d3fca/scripts/download-actionlint.bash) 1.7.12
