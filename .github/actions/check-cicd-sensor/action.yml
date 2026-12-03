@@ -1,0 +1,9 @@
+name: Check cicd-sensor coverage
+description: Verify the runtime sensor is the first step of changed Linux jobs.
+runs:
+  using: composite
+  steps:
+    - shell: bash
+      run: |
+        git diff --name-only -z --diff-filter=AMR HEAD^ HEAD -- .github/workflows/ |
+          xargs -0 ruby "$GITHUB_ACTION_PATH/sensor_policy.rb" check

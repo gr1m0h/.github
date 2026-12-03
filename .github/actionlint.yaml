@@ -1,0 +1,6 @@
+paths:
+  .github/workflows/actions-pin-lint.yml:
+    ignore:
+      # GitHub supports repository-relative $/ references. actionlint 1.7.12
+      # still treats this exact composite action reference as an unpinned action.
+      - 'specifying action "\$/\.github/actions/check-cicd-sensor" in invalid format because ref is missing'
