@@ -31,8 +31,17 @@ Every third-party action is SHA-pinned and runs the `cicd-sensor` step first.
 
 ## Release
 
-[tagpr](https://github.com/Songmu/tagpr) (`tagpr.yml`) maintains a release PR;
-merging it pushes a tag automatically.
+[tagpr](https://github.com/Songmu/tagpr) maintains the release PR. Merging it
+pushes the next tag. Repositories can use the
+[tagpr caller template](templates/caller-tagpr.yml.template) and pin the shared
+workflow to a release commit. Keep each repository's `.tagpr` and set the
+caller trigger to its release branch. The
+[tagpr configuration template](templates/tagpr-config.template) provides a
+starting point for repositories adopting tagpr.
+
+The reusable `release-go.yml` consumes the tag in the same workflow run.
+Projects with custom build or attestation steps can call `tagpr.yml` as a
+separate job and use its `tag` output.
 
 The bump kind is selected by PR labels:
 
