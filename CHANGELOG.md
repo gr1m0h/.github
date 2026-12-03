@@ -1,5 +1,9 @@
 # Changelog
 
+## [v1.1.16](https://github.com/gr1m0h/.github/compare/v1.1.15...v1.1.16) - 2026-12-03
+
+- ci: verify workflow dependency lockfiles by @gr1m0h in https://github.com/gr1m0h/.github/pull/61
+
 ## [v1.1.15](https://github.com/gr1m0h/.github/compare/v1.1.14...v1.1.15) - 2026-12-03
 
 - ci: require runtime sensor in shared workflows by @gr1m0h in https://github.com/gr1m0h/.github/pull/59
