@@ -1,5 +1,10 @@
 # Changelog
 
+## [v1.1.14](https://github.com/gr1m0h/.github/compare/v1.1.13...v1.1.14) - 2026-12-03
+
+- chore: retire legacy baseline distribution by @gr1m0h in https://github.com/gr1m0h/.github/pull/56
+- ci: share the tagpr release workflow by @gr1m0h in https://github.com/gr1m0h/.github/pull/58
+
 ## [v1.1.13](https://github.com/gr1m0h/.github/compare/v1.1.12...v1.1.13) - 2026-12-02
 
 - fix: keep automerge checks in Renovate by @gr1m0h in https://github.com/gr1m0h/.github/pull/54
