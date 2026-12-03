@@ -1,5 +1,9 @@
 # Changelog
 
+## [v1.1.15](https://github.com/gr1m0h/.github/compare/v1.1.14...v1.1.15) - 2026-12-03
+
+- ci: require runtime sensor in shared workflows by @gr1m0h in https://github.com/gr1m0h/.github/pull/59
+
 ## [v1.1.14](https://github.com/gr1m0h/.github/compare/v1.1.13...v1.1.14) - 2026-12-03
 
 - chore: retire legacy baseline distribution by @gr1m0h in https://github.com/gr1m0h/.github/pull/56
