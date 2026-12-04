@@ -42,6 +42,11 @@ workflows:
         - 'cicd-sensor/cicd-sensor-action@v0.0.41'
         - 'goreleaser/goreleaser-action@v7.3.0'
         - 'jdx/mise-action@v5.2.2'
+    '.github/workflows/scorecard.yml':
+        - 'actions/checkout@v7.0.1'
+        - 'cicd-sensor/cicd-sensor-action@v0.0.41'
+        - 'github/codeql-action@v4.39.4'
+        - 'ossf/scorecard-action@v2.6.0'
     '.github/workflows/security.yml': []
     '.github/workflows/tagpr-app.yml':
         - 'actions/checkout@v7.0.1'
@@ -113,6 +118,11 @@ dependencies:
         commit: 'sha1-8418fedb1110381a0d3ba51a7a415d7c1b884550'
         owner_id: 216188
         repo_id: 738284564
+    'ossf/scorecard-action@v2.6.0':
+        ref: 'v2.6.0'
+        commit: 'sha1-23f22cd43608bae7a1f1fa2603d7314dee9538a5'
+        owner_id: 67707773
+        repo_id: 421101922
     'songmu/tagpr@v1.22.0':
         ref: 'v1.22.0'
         commit: 'sha1-047aec4b6c0ce166f52958b5a97f5a3d927fd65b'
