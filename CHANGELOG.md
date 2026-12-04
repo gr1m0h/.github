@@ -1,5 +1,9 @@
 # Changelog
 
+## [v1.1.19](https://github.com/gr1m0h/.github/compare/v1.1.18...v1.1.19) - 2026-12-04
+
+- ci: automerge actionlint container digest pins by @gr1m0h in https://github.com/gr1m0h/.github/pull/68
+
 ## [v1.1.18](https://github.com/gr1m0h/.github/compare/v1.1.17...v1.1.18) - 2026-12-04
 
 - ci: authenticate tagpr with the release app by @gr1m0h in https://github.com/gr1m0h/.github/pull/65
