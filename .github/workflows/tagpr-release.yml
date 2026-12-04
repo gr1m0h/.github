@@ -4,9 +4,9 @@ on:
   push:
     branches: [main]
 
+permissions:
+  contents: read
+
 jobs:
   tagpr:
-    uses: ./.github/workflows/tagpr.yml
-    permissions:
-      contents: write
-      pull-requests: write
+    uses: ./.github/workflows/tagpr-app.yml
