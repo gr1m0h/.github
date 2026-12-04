@@ -48,7 +48,6 @@ workflows:
         - 'actions/create-github-app-token@v3.3.0'
         - 'cicd-sensor/cicd-sensor-action@v0.0.41'
         - 'songmu/tagpr@v1.22.0'
-    '.github/workflows/tagpr-release.yml': []
     '.github/workflows/tagpr.yml':
         - 'actions/checkout@v7.0.1'
         - 'cicd-sensor/cicd-sensor-action@v0.0.41'
