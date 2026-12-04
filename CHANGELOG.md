@@ -1,5 +1,10 @@
 # Changelog
 
+## [v1.1.18](https://github.com/gr1m0h/.github/compare/v1.1.17...v1.1.18) - 2026-12-04
+
+- ci: authenticate tagpr with the release app by @gr1m0h in https://github.com/gr1m0h/.github/pull/65
+- fix: run release tagpr directly on main by @gr1m0h in https://github.com/gr1m0h/.github/pull/66
+
 ## [v1.1.17](https://github.com/gr1m0h/.github/compare/v1.1.16...v1.1.17) - 2026-12-04
 
 - ci: lock shared workflow dependencies by @gr1m0h in https://github.com/gr1m0h/.github/pull/63
