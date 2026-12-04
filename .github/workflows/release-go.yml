@@ -54,23 +54,23 @@ jobs:
     permissions:
       contents: write
     steps:
-      - uses: cicd-sensor/cicd-sensor-action@2bc31a18949a77cd5f5bd452f24f00fbb507cdf6 # v0.0.41
+      - uses: cicd-sensor/cicd-sensor-action@v0.0.41
         with:
           enable-html-report: 'false'
           enable-attestation-artifact: 'false'
-      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: actions/checkout@v7.0.1
         with:
           # Full history + the tag tagpr just pushed onto this commit, so
           # goreleaser resolves the version from the tag.
           fetch-depth: 0
-      - uses: jdx/mise-action@8418fedb1110381a0d3ba51a7a415d7c1b884550 # v5.2.2
+      - uses: jdx/mise-action@v5.2.2
         with:
           experimental: true
       - name: prepare
         if: inputs.prepare-command != ''
         working-directory: ${{ inputs.working-directory }}
         run: ${{ inputs.prepare-command }}
-      - uses: goreleaser/goreleaser-action@a4f02ab5355a589de60d917a659ce617ed19b3de # v7.3.0
+      - uses: goreleaser/goreleaser-action@v7.3.0
         with:
           version: ${{ inputs.goreleaser-version }}
           args: release --clean
