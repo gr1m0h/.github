@@ -60,6 +60,7 @@ jobs:
           enable-attestation-artifact: 'false'
       - uses: actions/checkout@v7.0.1
         with:
+          persist-credentials: false
           # Full history + the tag tagpr just pushed onto this commit, so
           # goreleaser resolves the version from the tag.
           fetch-depth: 0

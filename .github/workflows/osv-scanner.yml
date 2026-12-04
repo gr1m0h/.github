@@ -20,6 +20,8 @@ jobs:
       # Without an explicit checkout the scanner runs against an empty
       # workspace and reports zero findings (a silent false negative).
       - uses: actions/checkout@v7.0.1
+        with:
+          persist-credentials: false
       - uses: google/osv-scanner-action/osv-scanner-action@v2.7.1
         with:
           scan-args: ${{ inputs.scan-args }}
