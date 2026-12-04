@@ -19,6 +19,7 @@ jobs:
       - uses: cicd-sensor/cicd-sensor-action@v0.0.41
       - uses: actions/checkout@v7.0.1
         with:
+          persist-credentials: false
           fetch-depth: ${{ inputs.fetch-depth }}
       - uses: gitleaks/gitleaks-action@v3.0.0
         env:
