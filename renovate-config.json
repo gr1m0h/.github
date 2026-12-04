@@ -9,6 +9,14 @@
       "automerge": true
     },
     {
+      "description": "Merge initial digest pins for the actionlint container after checks pass.",
+      "matchManagers": ["github-actions"],
+      "matchDatasources": ["docker"],
+      "matchPackageNames": ["rhysd/actionlint"],
+      "matchUpdateTypes": ["pinDigest"],
+      "automerge": true
+    },
+    {
       "description": "Group pinned updates to the shared OSS workflows.",
       "matchManagers": ["github-actions"],
       "matchDepTypes": ["workflow"],
