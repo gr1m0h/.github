@@ -1,5 +1,9 @@
 # Changelog
 
+## [v1.1.22](https://github.com/gr1m0h/.github/compare/v1.1.21...v1.1.22) - 2026-12-04
+
+- ci: disable checkout credential persistence by @gr1m0h in https://github.com/gr1m0h/.github/pull/74
+
 ## [v1.1.21](https://github.com/gr1m0h/.github/compare/v1.1.20...v1.1.21) - 2026-12-04
 
 - ci: add reusable OpenSSF Scorecard workflow by @gr1m0h in https://github.com/gr1m0h/.github/pull/72
