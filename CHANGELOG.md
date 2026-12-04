@@ -1,5 +1,9 @@
 # Changelog
 
+## [v1.1.20](https://github.com/gr1m0h/.github/compare/v1.1.19...v1.1.20) - 2026-12-04
+
+- fix: declare the release App key for reusable Tagpr by @gr1m0h in https://github.com/gr1m0h/.github/pull/70
+
 ## [v1.1.19](https://github.com/gr1m0h/.github/compare/v1.1.18...v1.1.19) - 2026-12-04
 
 - ci: automerge actionlint container digest pins by @gr1m0h in https://github.com/gr1m0h/.github/pull/68
