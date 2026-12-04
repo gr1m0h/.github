@@ -9,6 +9,10 @@ on:
         description: Optional tagpr configuration path relative to the caller repository root.
         type: string
         default: ""
+    secrets:
+      TAGPR_APP_PRIVATE_KEY:
+        description: The release App private key supplied by the caller's release environment.
+        required: true
     outputs:
       tag:
         description: Tag created or recovered by tagpr.
