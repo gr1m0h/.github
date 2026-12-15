@@ -1,5 +1,9 @@
 # Changelog
 
+## [v1.1.23](https://github.com/gr1m0h/.github/compare/v1.1.22...v1.1.23) - 2026-12-15
+
+- chore(deps): bump the actions-minor-patch group with 4 updates by @dependabot[bot] in https://github.com/gr1m0h/.github/pull/76
+
 ## [v1.1.22](https://github.com/gr1m0h/.github/compare/v1.1.21...v1.1.22) - 2026-12-04
 
 - ci: disable checkout credential persistence by @gr1m0h in https://github.com/gr1m0h/.github/pull/74
