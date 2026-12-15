@@ -64,7 +64,7 @@ jobs:
           # Full history + the tag tagpr just pushed onto this commit, so
           # goreleaser resolves the version from the tag.
           fetch-depth: 0
-      - uses: jdx/mise-action@v5.2.2
+      - uses: jdx/mise-action@v5.5.0
         with:
           experimental: true
       - name: prepare
