@@ -31,7 +31,7 @@ jobs:
     outputs:
       tag: ${{ steps.tagpr.outputs.tag }}
     steps:
-      - uses: cicd-sensor/cicd-sensor-action@v0.0.41
+      - uses: cicd-sensor/cicd-sensor-action@v0.0.42
         with:
           enable-html-report: 'false'
           enable-attestation-artifact: 'false'
@@ -41,14 +41,14 @@ jobs:
           persist-credentials: false
       - name: Get a token for this repository
         id: release-app
-        uses: actions/create-github-app-token@v3.4.0
+        uses: actions/create-github-app-token@v3.5.0
         with:
           client-id: ${{ vars.TAGPR_APP_CLIENT_ID }}
           private-key: ${{ secrets.TAGPR_APP_PRIVATE_KEY }}
           permission-contents: write
           permission-issues: read
           permission-pull-requests: write
-      - uses: Songmu/tagpr@v1.22.0
+      - uses: Songmu/tagpr@v1.22.1
         id: tagpr
         with:
           config: ${{ inputs.config-path }}
