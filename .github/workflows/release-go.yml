@@ -54,7 +54,7 @@ jobs:
     permissions:
       contents: write
     steps:
-      - uses: cicd-sensor/cicd-sensor-action@v0.0.41
+      - uses: cicd-sensor/cicd-sensor-action@v0.0.42
         with:
           enable-html-report: 'false'
           enable-attestation-artifact: 'false'
@@ -64,7 +64,7 @@ jobs:
           # Full history + the tag tagpr just pushed onto this commit, so
           # goreleaser resolves the version from the tag.
           fetch-depth: 0
-      - uses: jdx/mise-action@v5.5.0
+      - uses: jdx/mise-action@v5.7.0
         with:
           experimental: true
       - name: prepare

@@ -22,7 +22,7 @@ jobs:
   npm-audit:
     runs-on: ubuntu-latest
     steps:
-      - uses: cicd-sensor/cicd-sensor-action@v0.0.41
+      - uses: cicd-sensor/cicd-sensor-action@v0.0.42
       - uses: actions/checkout@v7.0.1
         with:
           persist-credentials: false
